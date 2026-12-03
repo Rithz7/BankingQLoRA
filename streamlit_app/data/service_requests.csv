@@ -1,0 +1,11 @@
+request_id,customer_id,request_type,description,channel,priority,status,assigned_to,created_date,sla_days,resolved_date
+BR001,C1001,Bank Statement,Customer requested a 6-month bank statement,Mobile App,Medium,Resolved,Agent A,2026-11-28,3,
+BR002,C1002,UPI Dispute,Amount debited but beneficiary not credited,Mobile App,High,Resolved,Agent B,2026-11-27,3,
+BR003,C1003,ATM Failure,Account debited but cash not dispensed,ATM,High,Resolved,Agent A,2026-11-27,5,
+BR004,C1004,NEFT Delay,NEFT transfer delayed beyond expected settlement,Branch,High,Resolved,Agent C,2026-11-26,3,2026-11-29
+BR005,C1005,Bank Statement,Customer requested an annual statement,Contact Centre,Low,Resolved,Agent B,2026-11-25,3,
+BR006,C1006,UPI Dispute,Merchant payment debited but confirmation missing,Mobile App,High,Open,Agent C,2026-11-28,5,
+BR007,C1007,Account Service,Customer requested mobile number update,Branch,Medium,Open,Agent A,2026-11-28,3,
+BR008,C1008,ATM Failure,Failed ATM cash withdrawal and debit,ATM,High,Resolved,Agent B,2026-11-24,5,
+BR009,C1009,NEFT Delay,Beneficiary has not received NEFT credit,Mobile App,Medium,Open,Agent C,2026-11-27,3,
+BR010,C1010,UPI Dispute,Failed UPI transaction refund pending,Contact Centre,Medium,In Progress,Agent A,2026-11-26,3,

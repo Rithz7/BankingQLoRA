@@ -1,0 +1,53 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# LoRA model directories
+banking_qwen_lora/
+banking_qwen_lora_v*/
+
+# Training datasets
+*.jsonl
+
+# Evaluation outputs
+*_evaluation*.csv
+*_test*.csv
+*_audit.csv
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Backup and obsolete files
+*_before_*.py
+*_backup.*
+*before_*.json
+evaluate_banking_lora_broken.py

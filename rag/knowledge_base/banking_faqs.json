@@ -1,0 +1,38 @@
+[
+  {
+    "id": "NEFT-01",
+    "title": "NEFT delayed credit or return",
+    "text": "RBI NEFT FAQ: beneficiary credit is expected within two hours from batch settlement. If credit cannot be afforded, the destination bank must return the transaction to the originating bank within two hours of completion of the batch. If neither credit nor return occurs within the prescribed period, penal interest at the current RBI LAF Repo Rate plus two percentage points applies for the period of delay, as described in the RBI FAQ. Verify batch settlement time, transaction status, and whether the transaction was credited or returned. Do not measure the two-hour period simply from customer initiation.",
+    "source": "https://systemhealth.rbi.org.in/Scripts/FAQView.aspx_Id%3D60%281%29.html"
+  },
+  {
+    "id": "UPI-01",
+    "title": "UPI transaction pending",
+    "text": "NPCI's UPI FAQ describes a transaction showing Pending where the payer has been debited but the beneficiary has not been credited. It says the transaction may be delayed at the beneficiary bank and that the amount may reach the beneficiary within 48 hours once the bank completes its daily settlements. Treat this as the FAQ guidance for the described pending state, not a universal timeline for every UPI failure. Verify the actual transaction status and applicable RBI framework.",
+    "source": "https://www.npci.org.in/what-we-do/upi/faqs"
+  },
+  {
+    "id": "UPI-02",
+    "title": "UPI failed transaction and debit",
+    "text": "NPCI's UPI FAQ says that for a failed transaction where the payer's account was debited, the amount should be refunded. If the refund does not arrive within one hour, NPCI advises contacting the bank's customer support. This customer-facing FAQ guidance must not be confused with the RBI's prescribed auto-reversal timelines for specific failed transaction categories. Confirm the transaction category and authoritative status before advising on a timeline.",
+    "source": "https://www.npci.org.in/what-we-do/upi/faqs"
+  },
+  {
+    "id": "ATM-01",
+    "title": "ATM transaction failed but account debited",
+    "text": "RBI guidance for a failed ATM or white-label ATM transaction where the customer's account was debited: banks must re-credit the account within a maximum of T+5 calendar days, where T is the transaction day. For delay beyond this period, compensation is ₹100 per day. Customers should lodge a complaint with the card-issuing bank or ATM-owner bank at the earliest. Verify the transaction and applicable complaint process. Source: RBI ATM FAQ.",
+    "source": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=75"
+  },
+  {
+    "id": "SAFE-01",
+    "title": "Safe handling of uncertain transaction status",
+    "text": "Operational safety note: when a payment request times out or its status is uncertain, first verify the authoritative transaction status and reference identifiers through approved bank systems. Do not assume the transaction failed and do not initiate a duplicate payment or reversal solely because a response timed out. Follow the bank's approved recovery and reconciliation procedures. This is a general safety principle, not a quoted RBI or NPCI rule.",
+    "source": "Internal prototype safety note; validate against your bank's approved procedures."
+  },
+  {
+    "id": "UPI-RBI-01",
+    "title": "RBI framework for UPI failed transaction timelines",
+    "text": "RBI's framework for failed transactions distinguishes UPI fund transfers from merchant payments. For a UPI fund transfer where the payer's account is debited but the beneficiary's account is not credited, if the beneficiary cannot be credited, auto-reversal is required by the beneficiary bank latest by T+1 day. For a UPI merchant payment where the account is debited but transaction confirmation is not received at the merchant location, auto-reversal is required within T+5 days. T refers to the transaction date (calendar date). Compensation of Rs.100 per day is payable for delay beyond the applicable T+1 or T+5 deadline, subject to the RBI framework's conditions. Where compensation is due, it is to be credited to the customer's account without waiting for a complaint or claim. These are outer limits under the framework, not a guarantee that every pending transaction will take this long. Establish the transaction category before applying a timeline and check current RBI guidance and approved bank procedures.",
+    "source": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/CIRCULAR677EC931A7A65E4D99AA957D8E85BC0A2A.PDF"
+  }
+]
